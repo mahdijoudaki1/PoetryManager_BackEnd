@@ -1,0 +1,8 @@
+2025-10-08 12:06:04.044 +03:30 [INF] jwtSettings : Data Source=168.119.204.33,1433;Initial Catalog=PoetryManager;User Id=sa;Password=m1473690085J
+2025-10-08 12:06:05.295 +03:30 [INF] jwtSettings : {"SecretKey":"y7g7xSfO7XMRAEyBgC3b","EncryptKey":"Kr5SAPEc6ttSmvye","Issuer":"Farasat","Audience":"TimeTracker","NotBeforeMinutes":0,"ExpirationMinutes":60}
+2025-10-08 12:09:05.189 +03:30 [INF] jwtSettings : Data Source=168.119.204.33,1433;Initial Catalog=PoetryManager;User Id=sa;Password=m1473690085J
+2025-10-08 12:09:05.511 +03:30 [INF] jwtSettings : {"SecretKey":"y7g7xSfO7XMRAEyBgC3b","EncryptKey":"Kr5SAPEc6ttSmvye","Issuer":"Farasat","Audience":"TimeTracker","NotBeforeMinutes":0,"ExpirationMinutes":60}
+2025-10-08 12:11:04.053 +03:30 [INF] jwtSettings : Data Source=168.119.204.33,1433;Initial Catalog=PoetryManager;User Id=sa;Password=m1473690085J
+2025-10-08 12:11:04.353 +03:30 [INF] jwtSettings : {"SecretKey":"y7g7xSfO7XMRAEyBgC3b","EncryptKey":"Kr5SAPEc6ttSmvye","Issuer":"Farasat","Audience":"TimeTracker","NotBeforeMinutes":0,"ExpirationMinutes":60}
+2025-10-08 12:11:52.562 +03:30 [INF] jwtSettings : Data Source=168.119.204.33,1433;Initial Catalog=PoetryManager;User Id=sa;Password=m1473690085J
+2025-10-08 12:11:52.915 +03:30 [INF] jwtSettings : {"SecretKey":"y7g7xSfO7XMRAEyBgC3b","EncryptKey":"Kr5SAPEc6ttSmvye","Issuer":"Farasat","Audience":"TimeTracker","NotBeforeMinutes":0,"ExpirationMinutes":60}
